@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "uk.co.zac_h.spacex",
+      "sha256_cert_fingerprints": [
+        "9D:CC:98:62:37:46:03:46:FE:2B:1A:3A:AA:2B:0E:D7:F2:04:AE:FE:53:3D:CA:C4:11:0D:8D:E5:EF:FC:66:0E",
+        "C5:61:9F:7D:CB:49:80:73:31:19:93:A0:75:B2:25:8C:F8:17:7D:1D:51:91:E4:0C:87:8C:98:B5:5B:F3:7D:EC"
+      ]
+    }
+  }
+]
